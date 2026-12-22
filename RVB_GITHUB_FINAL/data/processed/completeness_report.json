@@ -1,0 +1,21 @@
+{
+  "source_corpus": "rvb_best_output.zip:v10_letters.csv",
+  "edition_reference": "https://rvb.ru/18vek/letters_rus_writers/about.htm",
+  "official_edition_letters": 284,
+  "our_letters": 284,
+  "all_edition_numbers_001_to_284_present": true,
+  "missing_numbers": [],
+  "duplicate_urls": 0,
+  "empty_texts": 0,
+  "originally_nonempty_addressees": 195,
+  "newly_restored": 89,
+  "remaining_empty": 0,
+  "high_confidence_restored": 86,
+  "medium_confidence_restored": 3,
+  "limitations": [
+    "284/284 comparison is supported by edition number continuity and the publisher statement; exhaustive extraction of all 14 live index link lists was not feasible in this environment.",
+    "Series addressee for Muravyev does not mean each letter is addressed to both father and sister; segment-level addressees require manual annotation.",
+    "Lvov 224 exact title not independently opened; inherited addressee from series and flagged medium.",
+    "Primary previously populated 195 recipient fields were preserved without external revalidation."
+  ]
+}
