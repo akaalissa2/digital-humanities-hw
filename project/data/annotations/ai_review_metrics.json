@@ -1,0 +1,77 @@
+{
+  "salutation": {
+    "n_letters_included": 30,
+    "excluded_unclear": 0,
+    "detection": {
+      "counts": {
+        "tn": 2,
+        "tp": 27,
+        "fn": 1
+      },
+      "tp": 27,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.9642857142857143,
+      "f1": 0.9818181818181818
+    },
+    "span_exact": {
+      "tp": 29,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.90625,
+      "f1": 0.9508196721311475
+    },
+    "span_relaxed_token_f1_0_5": {
+      "tp": 29,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.90625,
+      "f1": 0.9508196721311475
+    }
+  },
+  "closing": {
+    "n_letters_included": 27,
+    "excluded_unclear": 3,
+    "detection": {
+      "counts": {
+        "tp": 19,
+        "tn": 2,
+        "fn": 6
+      },
+      "tp": 19,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.76,
+      "f1": 0.8636363636363636
+    },
+    "span_exact": {
+      "tp": 9,
+      "fp": 11,
+      "fn": 17,
+      "precision": 0.45,
+      "recall": 0.34615384615384615,
+      "f1": 0.3913043478260869
+    },
+    "span_relaxed_token_f1_0_5": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.7692307692307693,
+      "f1": 0.8695652173913044
+    }
+  },
+  "ru_original": {
+    "n_rows": 47
+  },
+  "ru_translation": {
+    "n_rows": 10
+  },
+  "note": "AI single-review, blind to V10.1 predictions until all spans written and SHA256 frozen. Not independent human evaluation. Candidate confidence high/medium; extended candidates not double counted. Multi-entity per document matched bipartite.",
+  "rules_hash": "36104121cff8",
+  "gold_sha256": "29a8fbdd92433ce8d72927c3faee92196c70ee85b42dd04a4bdd17ba3a6683aa"
+}
